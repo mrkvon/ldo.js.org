@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../assets/favicon.png">
-      <meta name="generator" content="zensical-0.1.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -36,7 +36,7 @@
       
         
       
-      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.0006804e.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/classic/main.616b03a6.min.css">
       
         
           
@@ -61,7 +61,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -3727,13 +3727,11 @@ Create a script to build ShEx shapes and convert them into Linked Data Objects. 
 </span></code></pre></div></p>
 <ul>
 <li><code>data</code>: The raw data to parse as a <code>string</code>.</li>
-<li><code>options</code> (optional): Parse options containing the following keys:<ul>
-<li><code>format</code> (optional): The format the data is in. The following are acceptable formats: <code>Turtle</code>, <code>TriG</code>, <code>N-Triples</code>, <code>N-Quads</code>, <code>N3</code>, <code>Notation3</code>.</li>
-<li><code>baseIRI</code> (optional): If this data is hosted at a specific location, you can provide the baseIRI of that location.</li>
-<li><code>blankNodePrefix</code> (optional): If blank nodes should have a prefix, that should be provided here.</li>
-<li><code>factory</code> (optional): a RDF Data Factory from  <a href="https://www.npmjs.com/package/@rdfjs/data-model"><code>@rdfjs/data-model</code></a>. </li>
-</ul>
-</li>
+<li><code>options</code> (optional): Parse options containing the following keys:
+    - <code>format</code> (optional): The format the data is in. The following are acceptable formats: <code>Turtle</code>, <code>TriG</code>, <code>N-Triples</code>, <code>N-Quads</code>, <code>N3</code>, <code>Notation3</code>.
+    - <code>baseIRI</code> (optional): If this data is hosted at a specific location, you can provide the baseIRI of that location.
+    - <code>blankNodePrefix</code> (optional): If blank nodes should have a prefix, that should be provided here.
+    - <code>factory</code> (optional): a RDF Data Factory from  <a href="https://www.npmjs.com/package/@rdfjs/data-model"><code>@rdfjs/data-model</code></a>. </li>
 </ul>
 <h2 id="getting-a-linked-data-object">Getting a Linked Data Object</h2>
 <p>Once you have an LdoDataset we can get a Linked Data Object. A linked data object feels just like a JavaScript object literal, but when you make modifications to it, it will affect the underlying LdoDataset.</p>
@@ -3978,7 +3976,7 @@ Create a script to build ShEx shapes and convert them into Linked Data Objects. 
       <script id="__config" type="application/json">{"annotate":null,"base":"../..","features":["navigation.instant","navigation.tracking","navigation.sections","navigation.indexes","navigation.footer","toc.follow","search.suggest","search.highlight"],"redirect":null,"search":"../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"current":"1.0.0-alpha.X","provider":"mike"}}</script>
     
     
-      <script src="../../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      <script src="../../assets/javascripts/bundle.6e080b7b.min.js"></script>
       
       
     

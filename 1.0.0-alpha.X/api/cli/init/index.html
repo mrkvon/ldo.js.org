@@ -25,7 +25,7 @@
       
       
       <link rel="icon" href="../../../assets/favicon.png">
-      <meta name="generator" content="zensical-0.1.5">
+      <meta name="generator" content="zensical-0.1.6">
     
     
       
@@ -36,7 +36,7 @@
       
         
       
-      <link rel="stylesheet" href="../../../assets/stylesheets/classic/main.0006804e.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/classic/main.616b03a6.min.css">
       
         
           
@@ -61,7 +61,7 @@
       
     
     
-    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    <script>__md_scope=new URL("../../..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce((e,t)=>(e<<5)-e+t.charCodeAt(0),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -3219,12 +3219,10 @@
 <ul>
 <li>Installs <code>@ldo/ldo</code> as a dependency</li>
 <li>Installs <code>@ldo/cli</code>, <code>@types/shexj</code>, and <code>@types/jsonld</code> as dev dependencies</li>
-<li>Selects a <code>PARENT_DIRECTORY</code><ul>
-<li>If the <code>--directory</code> parameter is set, the <code>PARENT_DIRECTORY</code> is the given directory.</li>
-<li>If <code>src</code>, <code>lib</code>, or <code>bin</code> are present in the project, the <code>PARENT_DIRECTORY</code> is <code>src</code>, <code>lib</code>, or <code>bin</code> selected in that order.</li>
-<li>Else the <code>PARENT_DIRECTORY</code> is the project's root directory.</li>
-</ul>
-</li>
+<li>Selects a <code>PARENT_DIRECTORY</code>
+    - If the <code>--directory</code> parameter is set, the <code>PARENT_DIRECTORY</code> is the given directory.
+    - If <code>src</code>, <code>lib</code>, or <code>bin</code> are present in the project, the <code>PARENT_DIRECTORY</code> is <code>src</code>, <code>lib</code>, or <code>bin</code> selected in that order.
+    - Else the <code>PARENT_DIRECTORY</code> is the project's root directory.</li>
 <li>Creates a file at <code>PARENT_DIRECTORY/_shapes/foafProfile.shex</code> to serve as an example ShEx file. (This can be deleted at any time)</li>
 <li>Adds a build script, <code>build:ldo</code>, to <code>package.json</code>. For example, if the <code>PARENT_DIRECTORY</code> was <code>foo</code> the following would be added:
  <div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a><span class="nt">"scripts"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
@@ -3345,7 +3343,7 @@
       <script id="__config" type="application/json">{"annotate":null,"base":"../../..","features":["navigation.instant","navigation.tracking","navigation.sections","navigation.indexes","navigation.footer","toc.follow","search.suggest","search.highlight"],"redirect":null,"search":"../../../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":{"current":"1.0.0-alpha.X","provider":"mike"}}</script>
     
     
-      <script src="../../../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.6e080b7b.min.js"></script>
       
       
     
